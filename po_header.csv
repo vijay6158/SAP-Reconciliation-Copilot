@@ -1,0 +1,6 @@
+po_number,vendor_id,vendor_name,company_code,po_date,currency,po_status
+450000001,V1001,ABC Pharmaceuticals,DR01,2026-08-01,INR,OPEN
+450000002,V1002,XYZ Chemicals,DR01,2026-08-02,INR,CLOSED
+450000003,V1003,MedSupply Ltd,DR01,2026-08-03,INR,OPEN
+450000004,V1004,HealthCore Industries,DR01,2026-08-04,INR,OPEN
+450000005,V1001,ABC Pharmaceuticals,DR01,2026-08-05,INR,CLOSED

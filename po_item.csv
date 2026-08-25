@@ -1,0 +1,6 @@
+po_number,item_no,material_id,material_description,ordered_qty,unit_price,tax_percent
+450000001,10,API-001,Paracetamol API,1000,500,18
+450000002,10,API-002,Amoxicillin API,500,800,18
+450000003,10,API-003,Azithromycin API,2000,750,18
+450000004,10,API-004,Metformin API,1500,600,18
+450000005,10,API-005,Ibuprofen API,800,450,18
